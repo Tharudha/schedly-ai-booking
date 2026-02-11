@@ -1,0 +1,13 @@
+# Node
+node_modules/
+
+# Python
+.venv/
+__pycache__/
+
+# Secrets
+.env
+google-service-account.json
+
+# OS
+.DS_Store
